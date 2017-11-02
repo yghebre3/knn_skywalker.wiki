@@ -1,3 +1,3 @@
 Welcome to the knn_skywalker wiki!
 
-![](/images/knn_skywalker.png)
+![](/knn_skywalker/images/knn_skywalker.png)
