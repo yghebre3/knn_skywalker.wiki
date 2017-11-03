@@ -17,5 +17,7 @@ Data-set sampling method affects accuracy results<br /><br />
 **FUTURE WORK**<br />
 K-Fold CV (bias/variance tradeoff when selecting K)<br />
 More data instances / merge multiple sets of data <br />
+[[/knn_skywalker/images/knn_skywalker.png]]
+
 
 
