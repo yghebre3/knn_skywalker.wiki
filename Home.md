@@ -24,7 +24,11 @@ KNN has great memory costs, & computational costs are minimal when training but 
 Downsampling greatly minimized computational costs and allowed model to ignore noises/distortions within each individual image<br /> 
 Data-set sampling method affects accuracy results<br /><br />
 **Future Work**<br />
-K-Fold CV (bias/variance tradeoff when selecting K)<br />
 More data instances / merge multiple sets of data <br />
+K-Fold CV (bias/variance tradeoff when selecting K)<br /><br />
+[[https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/CV.jpg|align=left]]<br /><br />
+
+
+
 
 
