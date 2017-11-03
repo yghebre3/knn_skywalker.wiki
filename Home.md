@@ -1,5 +1,5 @@
 **Welcome to the KNN Skywalker Wiki!**<br /><br />
-<img src="https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/hand0000.jpg" width="150" height="275"><br /><br />
+<img src="https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/hand0000.jpg" width="175" height="250"><br /><br />
 **KNN**<br />
 
 KNN is an instance-based, non-parametric, supervised learning algorithm which can be used for classification and regression.<br />
