@@ -6,7 +6,7 @@
 -Converted magnitude of bending into binary values<br />
 -Downsized size of images<br />
 -70/30 data set split<br /><br />
-**KNN(Varying K)**
+**KNN (Varying K)**
 [[https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/knn_skywalker.jpg|align=left]]<br /><br />
 Fine-tune hyperparameters; Optimal K is approximately 50<br />
 Overfitting occurs when training accuracy increases at the expense of testing accuracy decreasing: K = [0, 50]<br /><br />
