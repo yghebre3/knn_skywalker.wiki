@@ -1,5 +1,7 @@
 **Welcome to the KNN Skywalker Wiki!**<br /><br />
 **KNN**<br />
+
+<img src="https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/hand0000.jpg" width="700" height="300"><br /><br />
 KNN is an instance-based, non-parametric, supervised learning algorithm which can be used for classification and regression.<br />
 KNN stores all training data, which is why it's known for being costly in memory.<br />
 During testing, KNN takes a test instance, x_test, and determines the "K" closest neighbors using some distance formula.<br />
