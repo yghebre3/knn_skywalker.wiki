@@ -19,6 +19,6 @@ K-Fold CV (bias/variance tradeoff when selecting K)<br />
 More data instances / merge multiple sets of data <br />
 [[/images/knn_skywalker.png]]
 
-![](/images/knn_skywalker.png)
+![](/images/knn_skywalker.jpg)
 
 
