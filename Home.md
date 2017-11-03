@@ -1,7 +1,7 @@
 Welcome to the KNN Skywalker Wiki!
 
 
--Recreation of digit motion with ultrasound data
+-Recreation of digit motion with ultrasound data<br />
 -Separated a video into 3600 frames
 -Converted magnitude of bending into binary values
 -Downsized size of images
