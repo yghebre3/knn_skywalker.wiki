@@ -23,7 +23,7 @@ Overfitting occurs when training accuracy increases at the expense of testing ac
 KNN has great memory costs, & computational costs are minimal when training but great when testing<br />
 Downsampling greatly minimized computational costs and allowed model to ignore noises/distortions within each individual image<br /> 
 Data-set sampling method affects accuracy results<br /><br />
-**FUTURE WORK**<br />
+**Future Work**<br />
 K-Fold CV (bias/variance tradeoff when selecting K)<br />
 More data instances / merge multiple sets of data <br />
 
