@@ -16,13 +16,13 @@ For regression problems, the output for x_test is determined by the average of "
 **KNN (Varying K)**<br /><br />
 <img src="https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/knn_skywalker.jpg" width="500" height="300"><br /><br />
 Fine-tune hyperparameters; Optimal K is approximately 50<br />
-Overfitting occurs when training accuracy increases at the expense of testing accuracy decreasing: K = [0, 50]<br /><br />
+Overfitting occurs when training accuracy increases at the expense of testing accuracy decreasing: K = [0, 50]<br /><br /><br />
 **Learning Curve**<br />
 <img src="https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/knn_skywalker_learning_curve.jpg" width="500" height="300"><br /><br />
-**Interesting Findings**<br />
+**Interesting Findings**<br /><br />
 KNN has great memory costs, & computational costs are minimal when training but great when testing<br />
 Downsampling greatly minimized computational costs and allowed model to ignore noises/distortions within each individual image<br /> 
-Data-set sampling method affects accuracy results<br /><br />
+Data-set sampling method affects accuracy results<br /><br /><br />
 **Future Work**<br />
 More data instances / merge multiple sets of data <br />
 K-Fold CV (bias/variance tradeoff when selecting K)<br /><br />
