@@ -1,6 +1,6 @@
 **Welcome to the KNN Skywalker Wiki!**
 
-
+**Data Processing**
 -Recreation of digit motion with ultrasound data<br />
 -Separated a video into 3600 frames<br />
 -Converted magnitude of bending into binary values<br />
