@@ -1,6 +1,14 @@
-**Welcome to the KNN Skywalker Wiki!**
+**Welcome to the KNN Skywalker Wiki!**<br /><br />
+**KNN**<br />
+KNN is an instance-based, non-parametric, supervised learning algorithm which can be used for classification and regression.<br />
+KNN stores all training data, which is why it's known for being costly in memory.<br />
+During testing, KNN takes a test instance, x_test, and determines the "K" closest neighbors using some distance formula.<br />
+For classification problems, the output for x_test is determined by the majority vote of these "K" neighbors.<br />
+For regression problems, the output for x_test is determined by the average of "K" nearest neighbors' values.<br /> 
+[[https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/knn_skywalker_learning_curve.jpg|align=left]]<br /><br />
 
-**Data Processing**
+<br /><br />
+**Data Processing**<br />
 -Recreation of digit motion with ultrasound data<br />
 -Separated a video into 3600 frames<br />
 -Converted magnitude of bending into binary values<br />
