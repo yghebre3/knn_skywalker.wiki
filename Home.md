@@ -4,7 +4,7 @@ KNN is an instance-based, non-parametric, supervised learning algorithm which ca
 KNN stores all training data, which is why it's known for being costly in memory.<br />
 During testing, KNN takes a test instance, x_test, and determines the "K" closest neighbors using some distance formula.<br />
 For classification problems, the output for x_test is determined by the majority vote of these "K" neighbors.<br />
-For regression problems, the output for x_test is determined by the average of "K" nearest neighbors' values.<br /> 
+For regression problems, the output for x_test is determined by the average of "K" nearest neighbors' values.<br /> <br />
 [[https://github.com/yghebre3/knn_skywalker/blob/master/knn_skywalker/images/knn_skywalker_learning_curve.jpg|align=left]]<br /><br />
 
 <br /><br />
