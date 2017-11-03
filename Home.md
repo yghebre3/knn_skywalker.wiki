@@ -1,4 +1,4 @@
-Welcome to the knn_skywalker wiki!
+Welcome to the KNN Skywalker Wiki!
 
 
 -Recreation of digit motion with ultrasound data
